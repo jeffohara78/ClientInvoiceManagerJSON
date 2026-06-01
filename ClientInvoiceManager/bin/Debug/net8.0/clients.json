@@ -1,0 +1,26 @@
+[
+  {
+    "ClientId": 1001,
+    "ClientName": "The Nail Files",
+    "Email": "someyoungdong@gmail.com",
+    "Phone": "9987436688"
+  },
+  {
+    "ClientId": 1002,
+    "ClientName": "Auto Details",
+    "Email": "autodetails1@hotmail.com",
+    "Phone": "4567798000"
+  },
+  {
+    "ClientId": 1003,
+    "ClientName": "Big Rick\u0027s Oil Change",
+    "Email": "RickyBobby@gmail.com",
+    "Phone": "931-887-0133"
+  },
+  {
+    "ClientId": 1004,
+    "ClientName": "Jeff\u0027s Cyber Protection Plan",
+    "Email": "jeff.thewiz@yahoo.com",
+    "Phone": "502-760-2000"
+  }
+]

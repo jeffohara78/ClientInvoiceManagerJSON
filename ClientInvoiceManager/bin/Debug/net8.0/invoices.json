@@ -1,0 +1,44 @@
+[
+  {
+    "InvoiceId": 5001,
+    "ClientId": 1001,
+    "DateCreated": "2026-05-31T16:24:27.6940519-07:00",
+    "IsPaid": true,
+    "Items": [
+      {
+        "Description": "Nail design",
+        "Quantity": 2.5,
+        "UnitPrice": 20.00
+      }
+    ],
+    "DatePaid": null
+  },
+  {
+    "InvoiceId": 5002,
+    "ClientId": 1003,
+    "DateCreated": "2026-05-31T16:25:35.6204611-07:00",
+    "IsPaid": true,
+    "Items": [
+      {
+        "Description": "Oil change",
+        "Quantity": 1,
+        "UnitPrice": 100
+      }
+    ],
+    "DatePaid": "2026-05-31T17:09:31.9276198-07:00"
+  },
+  {
+    "InvoiceId": 5003,
+    "ClientId": 1004,
+    "DateCreated": "2026-05-31T16:59:04.6406879-07:00",
+    "IsPaid": false,
+    "Items": [
+      {
+        "Description": "Car wash",
+        "Quantity": 5,
+        "UnitPrice": 75
+      }
+    ],
+    "DatePaid": null
+  }
+]
